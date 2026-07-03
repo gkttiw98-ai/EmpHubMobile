@@ -1,0 +1,12 @@
+<svg width="70" height="53" viewBox="0 0 70 53" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M63.4918 4.97944L69.3758 1.08084" stroke="#023232" stroke-width="2"/>
+<path d="M59.3817 2.80406L60.4127 0.393321" stroke="#023232" stroke-width="2"/>
+<path d="M64.207 9.00708L66.9641 9.00708" stroke="#023232" stroke-width="2"/>
+<rect x="1" y="5.39331" width="60" height="46" rx="5" fill="white" stroke="#023232" stroke-width="2"/>
+<line x1="8" y1="27.3933" x2="27.3669" y2="27.3933" stroke="#023232" stroke-width="2" stroke-linecap="round"/>
+<line x1="8" y1="41.1782" x2="17.7173" y2="41.1782" stroke="#023232" stroke-width="2" stroke-linecap="round"/>
+<line x1="23.8525" y1="41.1782" x2="40.4624" y2="41.1782" stroke="#023232" stroke-width="2" stroke-linecap="round"/>
+<line x1="8" y1="34.2859" x2="34.2595" y2="34.2859" stroke="#33BDAC" stroke-width="2" stroke-linecap="round"/>
+<line x1="40.3945" y1="34.2859" x2="45.9763" y2="34.2859" stroke="#33BDAC" stroke-width="2" stroke-linecap="round"/>
+<path d="M2 20.3933H60V10.3933C60 8.18417 58.2091 6.39331 56 6.39331H6C3.79086 6.39331 2 8.18417 2 10.3933V20.3933Z" fill="#33BDAC"/>
+</svg>
